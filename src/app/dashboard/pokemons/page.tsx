@@ -1,8 +1,14 @@
+import { Metadata } from "next";
 import {
   PokemonGrid,
   type PokemonsResponse,
   type SimplePokemon,
 } from "@/pokemons";
+
+export const metadata: Metadata = {
+  title: "Pokemons",
+  description: "Pokemones",
+};
 
 const getPokemons = async (
   limit: number = 20,
