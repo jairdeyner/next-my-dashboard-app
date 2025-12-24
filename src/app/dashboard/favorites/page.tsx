@@ -1,9 +1,5 @@
 import { Metadata } from "next";
-import {
-  PokemonGrid,
-  type PokemonsResponse,
-  type SimplePokemon,
-} from "@/pokemons";
+import { PokemonGridFavorite } from "@/pokemons";
 
 export const metadata: Metadata = {
   title: "Favoritos",
@@ -17,7 +13,7 @@ export default async function PokemonsPage() {
         Pokémons favoritos <small className="text-blue-500">Gloval state</small>
       </span>
 
-      <PokemonGrid pokemons={[]} />
+      <PokemonGridFavorite />
     </div>
   );
 }
